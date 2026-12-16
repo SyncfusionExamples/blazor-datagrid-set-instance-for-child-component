@@ -4,7 +4,7 @@
 
 This sample demonstrates how to get and set a child grid instance in the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid). When working with hierarchical DataGrid layouts, developers often need to access child grid instances programmatically to perform operations, update settings, or interact with nested grid content. The sample illustrates a practical implementation pattern for obtaining references to child DataGrid components and managing them within a hierarchy grid structure. This approach is useful when implementing advanced parent-child grid interactions and dynamic grid behavior.
 
-## Key Features
+## Features
 
 - Demonstrates hierarchical DataGrid implementation using Syncfusion Blazor DataGrid.
 - Shows how to obtain a reference to a child grid instance.
@@ -16,40 +16,39 @@ This sample demonstrates how to get and set a child grid instance in the Syncfus
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file located in the `ChildGridInstance` project folder.
-3. Restore all NuGet packages.
-4. Set the `ChildGridInstance` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`ChildGridInstance.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `ChildGridInstance.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd ChildGridInstance
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-- `ChildGridInstance/Pages/` — contains the Blazor page that hosts the parent DataGrid, child DataGrid, and child instance management implementation.
-- `ChildGridInstance/Data/` — contains the sample data used by the hierarchy grid.
-
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
